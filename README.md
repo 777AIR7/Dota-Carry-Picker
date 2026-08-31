@@ -15,7 +15,7 @@ The app is two Python files:
 - **`carrypicker.py`** — the tkinter UI and the scoring logic. Sidebar roster with Favourites / All / Carry / Mid / Offlane / Support tabs and search, star toggles for favourites, five enemy pick boxes, and a ranked results table.
 - **`screen_reader.py`** — screen capture and hero detection. Grabs the draft area with `mss`, then does contrast-normalised template matching against Dota 2 CDN portrait art.
 
-Matchup data comes from Dotabuff, scraped with `curl_cffi` (to get past Cloudflare) and parsed with BeautifulSoup. Everything is cached in `heroes.json`, which also stores your favourites. On startup the app only fetches data for favourites that are missing it, rather than refreshing the whole roster.
+Matchup data comes from Dotabuff, scraped with `curl_cffi` (to get past Cloudflare) and parsed with BeautifulSoup. Everything is cached in `heroes.json`, which also stores your favourites.
 
 Enemy picks can be typed instead of scanned. The input boxes accept shorthand — acronyms, common nicknames, and prefix matching, around 30 aliases plus fuzzy fallback.
 
